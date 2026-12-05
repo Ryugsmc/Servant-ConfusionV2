@@ -1,6 +1,8 @@
 local HttpService = game:GetService("HttpService")
 local CoreGui = game:GetService("CoreGui")
 local Players = game:GetService("Players")
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+local LocalPlayer = Players.LocalPlayer
 local UserInputService = game:GetService("UserInputService")
 local RunService = game:GetService("RunService")
 
@@ -1893,10 +1895,6 @@ task.spawn(function()
     splashFrame.Visible = false
     homeFrame.Visible = true
 end)
-local Players = game:GetService("Players")
-local RunService = game:GetService("RunService")
-local ReplicatedStorage = game:GetService("ReplicatedStorage")
-local LocalPlayer = Players.LocalPlayer
 
 if _G.SY_GAME_LINK_STOP then
 	pcall(_G.SY_GAME_LINK_STOP)
